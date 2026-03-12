@@ -1,0 +1,108 @@
+
+
+main {
+    width: 80%;
+     margin: auto;
+    display: grid;
+    max-width: 1000px;
+    background-color: rgb(255, 255, 230);
+    grid-template-columns: 1fr 8fr;
+    grid-template-areas:
+        "h h"
+        "n n"
+        "as a"
+        "f f"
+    ;}
+nav {
+    background-color: red;
+    height: 50px;
+    grid-area: n;
+}
+img {
+    width: 100%;
+}
+body {
+    box-sizing: border-box;
+    background-image: url("kepek/hatter.jpg");
+}
+header {
+    background-image: url("kepek/fejlec.jpg");
+    height: 550px;
+    color: red;
+    font-weight: bold;
+    font-family: cursive;
+    grid-area: h;
+    padding: 60px;
+    text-align: center;
+
+}
+aside {
+    grid-area: as;
+}
+aside img {
+    width: 100%;
+    border-radius: 2px;
+    min-height: 100px;
+    border: #ff1a1a solid 1px;
+}
+article img{
+    border-radius: 20px;
+    box-shadow: 4px 4px 10px gray;
+    padding: 5px;
+}
+nav ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    border: 1px solid white;
+
+}
+
+nav li {
+    margin-top: 0.5pt;
+    padding: 6px;
+}
+
+nav li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+article {
+    grid-area: a;
+}
+article img {
+    border-radius:2px;
+    float: right;
+    width: 200px;
+}
+article h2 {
+    font-size: 10px;
+    color: #ff1a1a;
+    font-family: 'Cambria, Cochin, Georgia, Times, 'Times New Roman', serif';
+}
+
+
+
+
+footer {
+    color: #ffffff;
+    text-align: center;
+    grid-area: f;
+    background-color: red;
+}
+
+
+@media (max-width: 500px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "h"
+            "n"
+            "a"
+            "as"
+            "f"
+        ;
+    }
+}
