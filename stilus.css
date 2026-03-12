@@ -70,6 +70,8 @@ nav li a {
 }
 
 article {
+    text-align: justify;
+    padding: 10px;
     grid-area: a;
 }
 article img {
